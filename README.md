@@ -2,6 +2,9 @@
 
 Monokai theme for JupyterLab 4 and JupyterLite: UI, editor syntax colours and outputs.
 
+![notebook](https://raw.githubusercontent.com/DerThorsten/jupyter-monokai-theme/main/screenshots/notebook.png)
+![file editor](https://raw.githubusercontent.com/DerThorsten/jupyter-monokai-theme/main/screenshots/file-editor.png)
+
 ```
 pip install jupyter-monokai-theme
 ```
