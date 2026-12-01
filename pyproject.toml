@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "jupyter-monokai-theme"
+version = "0.1.0"
+description = "Monokai theme for JupyterLab and JupyterLite"
+readme = "README.md"
+license = "BSD-3-Clause"
+requires-python = ">=3.9"
+classifiers = [
+    "Framework :: Jupyter",
+    "Framework :: Jupyter :: JupyterLab :: 4",
+    "Framework :: Jupyter :: JupyterLab :: Extensions :: Prebuilt",
+    "Framework :: Jupyter :: JupyterLab :: Extensions :: Themes",
+]
+
+[project.urls]
+Homepage = "https://github.com/DerThorsten/jupyter-monokai-theme"
+
+# No Python code: the wheel only ships the prebuilt labextension
+# (run `jlpm build:prod` first).
+[tool.hatch.build.targets.wheel]
+bypass-selection = true
+# bypass-selection would also drop the shared-data directory below
+artifacts = ["share/jupyter/labextensions/**"]
+
+[tool.hatch.build.targets.wheel.shared-data]
+"labextension" = "share/jupyter/labextensions/jupyter-monokai-theme"
+"install.json" = "share/jupyter/labextensions/jupyter-monokai-theme/install.json"

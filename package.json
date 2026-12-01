@@ -1,0 +1,35 @@
+{
+  "name": "jupyter-monokai-theme",
+  "version": "0.1.0",
+  "description": "Monokai theme for JupyterLab and JupyterLite",
+  "license": "BSD-3-Clause",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DerThorsten/jupyter-monokai-theme.git"
+  },
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "files": [
+    "lib",
+    "style"
+  ],
+  "scripts": {
+    "build": "tsc && jupyter labextension build --development True .",
+    "build:prod": "tsc && jupyter labextension build ."
+  },
+  "dependencies": {
+    "@jupyterlab/application": "^4.4.0",
+    "@jupyterlab/apputils": "^4.4.0"
+  },
+  "devDependencies": {
+    "@jupyterlab/builder": "^4.4.0",
+    "@jupyterlab/core-meta": "^4.6.0",
+    "@jupyterlab/theme-dark-extension": "^4.4.0",
+    "typescript": "~5.5.4"
+  },
+  "jupyterlab": {
+    "extension": true,
+    "outputDir": "labextension",
+    "themePath": "style/index.css"
+  }
+}

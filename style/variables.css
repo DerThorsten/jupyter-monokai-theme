@@ -1,0 +1,154 @@
+/* Monokai overrides on top of JupyterLab's dark theme variables. */
+
+:root {
+  --mk-bg: #272822;
+  --mk-bg-dark: #1e1f1c;
+  --mk-bg-light: #3e3d32;
+  --mk-bg-lighter: #49483e;
+  --mk-fg: #f8f8f2;
+  --mk-comment: #75715e;
+  --mk-pink: #f92672;
+  --mk-green: #a6e22e;
+  --mk-yellow: #e6db74;
+  --mk-orange: #fd971f;
+  --mk-purple: #ae81ff;
+  --mk-cyan: #66d9ef;
+
+  /* Borders */
+  --jp-border-color0: var(--mk-bg-lighter);
+  --jp-border-color1: var(--mk-bg-lighter);
+  --jp-border-color2: var(--mk-bg-light);
+  --jp-border-color3: var(--mk-bg-dark);
+  --jp-inverse-border-color: var(--mk-comment);
+
+  /* Fonts */
+  --jp-ui-font-color0: var(--mk-fg);
+  --jp-ui-font-color1: rgba(248, 248, 242, 0.87);
+  --jp-ui-font-color2: rgba(248, 248, 242, 0.6);
+  --jp-ui-font-color3: rgba(248, 248, 242, 0.4);
+  --jp-content-font-color0: var(--mk-fg);
+  --jp-content-font-color1: var(--mk-fg);
+  --jp-content-font-color2: rgba(248, 248, 242, 0.7);
+  --jp-content-font-color3: rgba(248, 248, 242, 0.5);
+  --jp-content-link-color: var(--mk-cyan);
+  --jp-content-link-visited-color: var(--mk-purple);
+  --jp-content-link-hover-color: var(--mk-green);
+
+  /* Layout */
+  --jp-layout-color0: var(--mk-bg);
+  --jp-layout-color1: var(--mk-bg-dark);
+  --jp-layout-color2: var(--mk-bg-light);
+  --jp-layout-color3: var(--mk-bg-lighter);
+  --jp-layout-color4: var(--mk-comment);
+  --jp-inverse-layout-color0: var(--mk-fg);
+  --jp-inverse-layout-color1: var(--mk-fg);
+
+  /* Brand / accent / state */
+  --jp-brand-color0: #3fb8cf;
+  --jp-brand-color1: var(--mk-cyan);
+  --jp-brand-color2: #8be4f4;
+  --jp-brand-color3: #b8eef8;
+  --jp-brand-color4: #e0f8fc;
+  --jp-accent-color0: #86b824;
+  --jp-accent-color1: var(--mk-green);
+  --jp-accent-color2: #bfeb6a;
+  --jp-accent-color3: #dcf5ad;
+  --jp-warn-color0: #d87c10;
+  --jp-warn-color1: var(--mk-orange);
+  --jp-warn-color2: #feb45c;
+  --jp-warn-color3: #fed6a3;
+  --jp-error-color0: #d01257;
+  --jp-error-color1: var(--mk-pink);
+  --jp-error-color2: #fb6a9d;
+  --jp-error-color3: #fdb3cc;
+  --jp-success-color0: #86b824;
+  --jp-success-color1: var(--mk-green);
+  --jp-success-color2: #bfeb6a;
+  --jp-success-color3: #dcf5ad;
+  --jp-info-color0: #3fb8cf;
+  --jp-info-color1: var(--mk-cyan);
+  --jp-info-color2: #8be4f4;
+  --jp-info-color3: #b8eef8;
+
+  /* Cells */
+  --jp-cell-editor-background: var(--mk-bg);
+  --jp-cell-editor-border-color: var(--mk-bg-light);
+  --jp-cell-editor-box-shadow: none;
+  --jp-cell-editor-active-background: var(--mk-bg);
+  --jp-cell-editor-active-border-color: var(--mk-comment);
+  --jp-cell-prompt-not-active-font-color: var(--mk-comment);
+  --jp-cell-inprompt-font-color: var(--mk-cyan);
+  --jp-cell-outprompt-font-color: var(--mk-orange);
+  --jp-notebook-select-background: var(--mk-bg);
+  --jp-notebook-multiselected-color: rgba(102, 217, 239, 0.15);
+
+  /* Rendermime */
+  --jp-rendermime-error-background: rgba(249, 38, 114, 0.2);
+  --jp-rendermime-table-row-background: var(--mk-bg-dark);
+  --jp-rendermime-table-row-hover-background: rgba(102, 217, 239, 0.15);
+
+  /* Toolbar / inputs */
+  --jp-toolbar-box-shadow: none;
+  --jp-input-box-shadow: inset 0 0 2px var(--mk-cyan);
+  --jp-input-background: var(--mk-bg-light);
+  --jp-input-active-box-shadow-color: rgba(102, 217, 239, 0.3);
+
+  /* Editor */
+  --jp-editor-selected-background: var(--mk-bg-lighter);
+  --jp-editor-selected-focused-background: var(--mk-bg-lighter);
+  --jp-editor-cursor-color: #f8f8f0;
+
+  /* Syntax highlighting */
+  --jp-mirror-editor-keyword-color: var(--mk-pink);
+  --jp-mirror-editor-atom-color: var(--mk-purple);
+  --jp-mirror-editor-number-color: var(--mk-purple);
+  --jp-mirror-editor-def-color: var(--mk-green);
+  --jp-mirror-editor-variable-color: var(--mk-fg);
+  --jp-mirror-editor-variable-2-color: var(--mk-orange);
+  --jp-mirror-editor-variable-3-color: var(--mk-cyan);
+  --jp-mirror-editor-punctuation-color: var(--mk-fg);
+  --jp-mirror-editor-property-color: var(--mk-fg);
+  --jp-mirror-editor-operator-color: var(--mk-pink);
+  --jp-mirror-editor-comment-color: var(--mk-comment);
+  --jp-mirror-editor-string-color: var(--mk-yellow);
+  --jp-mirror-editor-string-2-color: var(--mk-yellow);
+  --jp-mirror-editor-meta-color: var(--mk-cyan);
+  --jp-mirror-editor-qualifier-color: var(--mk-green);
+  --jp-mirror-editor-builtin-color: var(--mk-cyan);
+  --jp-mirror-editor-bracket-color: var(--mk-fg);
+  --jp-mirror-editor-tag-color: var(--mk-pink);
+  --jp-mirror-editor-attribute-color: var(--mk-green);
+  --jp-mirror-editor-header-color: var(--mk-green);
+  --jp-mirror-editor-quote-color: var(--mk-comment);
+  --jp-mirror-editor-link-color: var(--mk-cyan);
+  --jp-mirror-editor-error-color: var(--mk-pink);
+  --jp-mirror-editor-hr-color: var(--mk-comment);
+
+  /* Search */
+  --jp-search-selected-match-background-color: var(--mk-yellow);
+  --jp-search-selected-match-color: var(--mk-bg);
+  --jp-search-unselected-match-background-color: var(--mk-bg-lighter);
+  --jp-search-unselected-match-color: var(--mk-fg);
+
+  /* Scrollbars */
+  --jp-scrollbar-background-color: var(--mk-bg-dark);
+  --jp-scrollbar-thumb-color: 117, 113, 94;
+
+  /* Buttons */
+  --jp-accept-color-normal: #3fa7bd;
+  --jp-accept-color-hover: #3594a8;
+  --jp-accept-color-active: #2b8093;
+  --jp-warn-color-normal: #d01257;
+  --jp-warn-color-hover: #b80f4c;
+  --jp-warn-color-active: #9f0c41;
+  --jp-reject-color-normal: var(--mk-comment);
+  --jp-reject-color-hover: #666352;
+  --jp-reject-color-active: var(--mk-bg-lighter);
+
+  /* Icons */
+  --jp-jupyter-icon-color: var(--mk-orange);
+  --jp-notebook-icon-color: var(--mk-orange);
+  --jp-json-icon-color: var(--mk-yellow);
+  --jp-switch-true-position-color: var(--mk-green);
+  --jp-focus-outline-color: var(--mk-cyan);
+}
