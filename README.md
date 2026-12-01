@@ -8,12 +8,14 @@ pip install jupyter-monokai-theme
 
 Then pick *Settings → Theme → Monokai*.
 
-Demo: https://derthorsten.github.io/nicelite/
+Demo (together with [jupyter-codemirror-extras](https://github.com/DerThorsten/jupyter-codemirror-extras)):
+https://derthorsten.github.io/jupyter-monokai-theme/lab/index.html?path=demo.ipynb
 
 ## Development
 
 ```
 pixi run build    # builds the labextension and a wheel in dist/
+pixi run lite     # builds the JupyterLite demo site in _site/
 ```
 
 ## Release
